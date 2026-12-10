@@ -1,0 +1,19 @@
+/* Alle Absätze werden rot */
+p {
+    color: red;
+}
+
+/* Alle Überschriften werden blau */
+h1 {
+    color: blue;
+}
+
+/* Der Absatz mit der ID "einzigartig" wird grün */
+#einzigartig {
+    color: green;
+}
+
+/* Alle Absätze mit der Klasse "besonders" werden gelb */
+.besonders {
+    color: yellow;
+}

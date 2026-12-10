@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Externer Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Farben -->
+<p style="color: red;">Dies ist ein Absatz</p>
+<p style="color: rgb(255,0,0);">Dies ist ein Absatz</p>
+<p style="color: #ff0000;">Dies ist ein Absatz</p>
+
+<!-- Ausrichtung -->
+<h1 style="text-align: start;">Überschrift 1</h1>
+<h1 style="text-align: left;">Überschrift 1</h1>
+<h1 style="text-align: end;">Überschrift 1</h1>
+<h1 style="text-align: right;">Überschrift 1</h1>
+<h1 style="text-align: center;">Überschrift 1</h1>
+<h1 style="text-align: justify;">Überschrift 1</h1>
+
+<!-- Schrift-Stil, nicht alle Unterschiede sichtbar -->
+<p style="font-weight: normal;">Lorem ipsum dolor sit.</p>
+<p style="font-weight: bold;">Lorem ipsum dolor sit.</p>
+<p style="font-weight: lighter;">Lorem ipsum dolor sit.</p>
+<p style="font-weight: bolder;">Lorem ipsum dolor sit.</p>
+<p style="font-weight: 100;">Lorem ipsum dolor sit.</p>
+<p style="font-weight: 600;">Lorem ipsum dolor sit.</p>
+
+<!-- Schrift-Größe -->
+<p style="font-size: 20px;">Lorem ipsum dolor sit.</p>
+<p style="font-size: 2em;">Lorem ipsum dolor sit.</p>
+<p style="font-size: 200%;">Lorem ipsum dolor sit.</p>
+
+<!-- Schrift-Stil -->
+<p style="font-style: italic;">Lorem ipsum dolor sit.</p>
+<p style="text-decoration-line: underline;">Lorem ipsum dolor sit.</p>
+<p style="text-decoration-line: line-through;">Lorem ipsum dolor sit.</p>
+<p style="border: 4px solid green;">Lorem ipsum dolor sit.</p>
+
+<!-- Schrift-Familie -->
+<p style="font-family:'Times New Roman', Times, serif;"></p>
+<p style="font-family: 'Arial', sans-serif;"></p>
+<p style="font-family: 'Courier New', Courier, monospace;"></p>
+
+<!-- Hintergrund-Farbe -->
+<p style="background-color: lime;">Lorem ipsum dolor sit.</p>
+<p style="background-color: rgb(0,255,0);">Lorem ipsum dolor sit.</p>
+
+<!-- Listen -->
+<ul style="list-style-type: square">
+        <li>Hallo</li>
+        <li>wie</li>
+        <li>geht's</li>
+</ul>
+
+<!-- Listen mit Unicode-Zeichen (Emojis) als Listenpunkte -->
+<ul style="list-style-type: '\1F44D';">
+        <li>Hallo</li>
+        <li>wie</li>
+        <li>geht's</li>
+</ul>
+
+<!-- Listen mit unterschiedlichen Unicode-Zeichen (Emojis) als Listenpunkte -->
+<ul style="font-family:Arial, Helvetica, sans-serif; font-size: 4em;margin-left:50px">
+  <li style="list-style-type: '\01F34C';">Banane</li>
+  <li style="list-style-type: '\01F34A';">Mandarine</li>
+  <li style="list-style-type: '\01F34E';">Apfel</li>
+</ul>
+
+<!-- Unicode-Zeichen in Hexadezimaldarstellung -->
+<p style="font-size: 5em;">Diese &#128640; fliegt zum &#127771;.</p>
+
+<p>Dies ist ein Absatz</p>
+<h1>Dies ist eine Überschrift</h1>
+<p id="einzigartig">Dieser Absatz ist besonders</p>
+<p class="besonders">Dieser Absatz ist auch besonders</p>
+<p class="besonders">Dieser Absatz ist ebenfalls besonders</p>
+</body>
+</html>
