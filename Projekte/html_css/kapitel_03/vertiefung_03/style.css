@@ -1,0 +1,26 @@
+
+h1 {
+    color:#eba0ac;
+}
+
+h2 {
+    color:#fab387;
+}
+
+a {
+    color: #74c7ec;
+}
+
+#othercolor {
+    color: #cba6f7;
+}
+
+ul {
+    color:#74c7ec;
+    list-style-type: square;
+}
+
+body {
+    background-color:#1e1e2e;
+}
+
