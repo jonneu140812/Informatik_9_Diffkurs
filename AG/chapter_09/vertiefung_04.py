@@ -1,5 +1,9 @@
 
 import random
+import time
+
+start: float = time.time()
+
 
 allowedSigns: list[str] = ['1','2','3','4','5','6','7','8','9','0','a','b','c','d','e','f','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z','#','!','$','%','&','?','_']
 
@@ -16,6 +20,8 @@ for i in allowedSigns:
             guess = i + x + n
             if guess == code:
                 print(guess)
-                quit()
-            elif guess[0] == code[0]:
-                print('first charactor correct')
+                pass 
+
+end: float = time.time()
+
+print(end - start)
